@@ -1,0 +1,17 @@
+[;; 1) Producto inexistente en M1
+ {:machine "M1" :tipo :venta :codigo "Z9" :pago [20]}
+
+ ;; 2) Pago insuficiente en M1 (papas valen 15 y solo paga 10)
+ {:machine "M1" :tipo :venta :codigo "A1" :pago [10]}
+
+ ;; 3) Sin inventario en M2 (papas A1 con cantidad 0)
+ {:machine "M2" :tipo :venta :codigo "A1" :pago [20]}
+
+ ;; 4) Sin cambio suficiente en M1
+ ;;    paga 20 por un producto de 15, pero la máquina no tiene monedas
+ ;;    de 5 ni combinaciones para devolver ese cambio.
+ {:machine "M1" :tipo :venta :codigo "A1" :pago [20]}
+
+ ;; 5) Venta válida en M2 para comprobar que, después de los errores,
+ ;;    la máquina todavía puede procesar una transacción correcta.
+ {:machine "M2" :tipo :venta :codigo "D4" :pago [10 2]}]

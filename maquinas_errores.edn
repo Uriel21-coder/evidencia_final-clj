@@ -1,0 +1,25 @@
+[{:id "M1"
+  :productos [{:codigo "A1" :nombre "papas" :precio 15 :cant 1}
+              {:codigo "B2" :nombre "soda"  :precio 20 :cant 1}]
+  :dinero    [{:denom  1 :cant 0}
+              {:denom  2 :cant 0}
+              {:denom  5 :cant 0}
+              {:denom 10 :cant 1}
+              {:denom 20 :cant 0}
+              {:denom 50 :cant 0}
+              {:denom 100 :cant 0}
+              {:denom 200 :cant 0}]
+  :ventas 0}
+
+ {:id "M2"
+  :productos [{:codigo "A1" :nombre "papas" :precio 15 :cant 0}
+              {:codigo "D4" :nombre "agua"  :precio 12 :cant 1}]
+  :dinero    [{:denom  1 :cant 0}
+              {:denom  2 :cant 0}
+              {:denom  5 :cant 0}
+              {:denom 10 :cant 1}
+              {:denom 20 :cant 0}
+              {:denom 50 :cant 0}
+              {:denom 100 :cant 0}
+              {:denom 200 :cant 0}]
+  :ventas 0}]

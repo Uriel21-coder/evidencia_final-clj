@@ -1,0 +1,55 @@
+[{:id "M1"
+  :productos [{:codigo "A1" :nombre "papas"   :precio 15 :cant 30}
+              {:codigo "B2" :nombre "soda"    :precio 20 :cant 20}
+              {:codigo "C3" :nombre "galleta" :precio 10 :cant 25}]
+  :dinero    [{:denom 1   :cant 50}
+              {:denom 2   :cant 50}
+              {:denom 5   :cant 40}
+              {:denom 10  :cant 40}
+              {:denom 20  :cant 30}
+              {:denom 50  :cant 20}
+              {:denom 100 :cant 10}
+              {:denom 200 :cant 5}]
+  :ventas 0}
+
+ {:id "M2"
+  :productos [{:codigo "A1" :nombre "papas"   :precio 15 :cant 25}
+              {:codigo "B2" :nombre "soda"    :precio 20 :cant 25}
+              {:codigo "C3" :nombre "galleta" :precio 10 :cant 30}]
+  :dinero    [{:denom 1   :cant 40}
+              {:denom 2   :cant 40}
+              {:denom 5   :cant 35}
+              {:denom 10  :cant 35}
+              {:denom 20  :cant 25}
+              {:denom 50  :cant 15}
+              {:denom 100 :cant 10}
+              {:denom 200 :cant 5}]
+  :ventas 0}
+
+ {:id "M3"
+  :productos [{:codigo "A1" :nombre "papas"   :precio 15 :cant 40}
+              {:codigo "B2" :nombre "soda"    :precio 20 :cant 15}
+              {:codigo "C3" :nombre "galleta" :precio 10 :cant 20}]
+  :dinero    [{:denom 1   :cant 60}
+              {:denom 2   :cant 50}
+              {:denom 5   :cant 45}
+              {:denom 10  :cant 40}
+              {:denom 20  :cant 30}
+              {:denom 50  :cant 20}
+              {:denom 100 :cant 10}
+              {:denom 200 :cant 5}]
+  :ventas 0}
+
+ {:id "M4"
+  :productos [{:codigo "A1" :nombre "papas"   :precio 15 :cant 35}
+              {:codigo "B2" :nombre "soda"    :precio 20 :cant 30}
+              {:codigo "C3" :nombre "galleta" :precio 10 :cant 40}]
+  :dinero    [{:denom 1   :cant 50}
+              {:denom 2   :cant 50}
+              {:denom 5   :cant 40}
+              {:denom 10  :cant 40}
+              {:denom 20  :cant 30}
+              {:denom 50  :cant 20}
+              {:denom 100 :cant 10}
+              {:denom 200 :cant 5}]
+  :ventas 0}]

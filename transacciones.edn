@@ -1,0 +1,6 @@
+[{:machine "M1" :tipo :venta :codigo "A1" :pago [10 5]}
+ {:machine "M2" :tipo :venta :codigo "A1" :pago [20]}
+ {:machine "M1" :tipo :recarga-producto :codigo "B2" :cantidad 5}
+ {:machine "M2" :tipo :recarga-efectivo :denom 10 :cantidad 3}
+ {:machine "M1" :tipo :venta :codigo "C3" :pago [10 10]}
+ {:machine "M2" :tipo :venta :codigo "D4" :pago [20]}]

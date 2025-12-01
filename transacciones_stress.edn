@@ -1,0 +1,47 @@
+[;; M1 – muchas ventas válidas
+ {:machine "M1" :tipo :venta :codigo "A1" :pago [10 5]}
+ {:machine "M1" :tipo :venta :codigo "A1" :pago [10 5]}
+ {:machine "M1" :tipo :venta :codigo "B2" :pago [20]}
+ {:machine "M1" :tipo :venta :codigo "B2" :pago [20]}
+ {:machine "M1" :tipo :venta :codigo "C3" :pago [10]}
+ {:machine "M1" :tipo :venta :codigo "C3" :pago [10]}
+ {:machine "M1" :tipo :venta :codigo "A1" :pago [10 5]}
+ {:machine "M1" :tipo :venta :codigo "A1" :pago [10 5]}
+ {:machine "M1" :tipo :venta :codigo "B2" :pago [20]}
+ {:machine "M1" :tipo :venta :codigo "C3" :pago [10]}
+
+ ;; M2 – también muchas ventas válidas
+ {:machine "M2" :tipo :venta :codigo "A1" :pago [10 5]}
+ {:machine "M2" :tipo :venta :codigo "A1" :pago [10 5]}
+ {:machine "M2" :tipo :venta :codigo "B2" :pago [20]}
+ {:machine "M2" :tipo :venta :codigo "B2" :pago [20]}
+ {:machine "M2" :tipo :venta :codigo "C3" :pago [10]}
+ {:machine "M2" :tipo :venta :codigo "C3" :pago [10]}
+ {:machine "M2" :tipo :venta :codigo "A1" :pago [10 5]}
+ {:machine "M2" :tipo :venta :codigo "B2" :pago [20]}
+ {:machine "M2" :tipo :venta :codigo "C3" :pago [10]}
+ {:machine "M2" :tipo :venta :codigo "C3" :pago [10]}
+
+ ;; M3 – ventas repartidas
+ {:machine "M3" :tipo :venta :codigo "A1" :pago [10 5]}
+ {:machine "M3" :tipo :venta :codigo "A1" :pago [10 5]}
+ {:machine "M3" :tipo :venta :codigo "A1" :pago [10 5]}
+ {:machine "M3" :tipo :venta :codigo "B2" :pago [20]}
+ {:machine "M3" :tipo :venta :codigo "B2" :pago [20]}
+ {:machine "M3" :tipo :venta :codigo "C3" :pago [10]}
+ {:machine "M3" :tipo :venta :codigo "C3" :pago [10]}
+ {:machine "M3" :tipo :venta :codigo "C3" :pago [10]}
+ {:machine "M3" :tipo :venta :codigo "B2" :pago [20]}
+ {:machine "M3" :tipo :venta :codigo "A1" :pago [10 5]}
+
+ ;; M4 – más transacciones para cargar el sistema
+ {:machine "M4" :tipo :venta :codigo "A1" :pago [10 5]}
+ {:machine "M4" :tipo :venta :codigo "A1" :pago [10 5]}
+ {:machine "M4" :tipo :venta :codigo "A1" :pago [10 5]}
+ {:machine "M4" :tipo :venta :codigo "B2" :pago [20]}
+ {:machine "M4" :tipo :venta :codigo "B2" :pago [20]}
+ {:machine "M4" :tipo :venta :codigo "B2" :pago [20]}
+ {:machine "M4" :tipo :venta :codigo "C3" :pago [10]}
+ {:machine "M4" :tipo :venta :codigo "C3" :pago [10]}
+ {:machine "M4" :tipo :venta :codigo "C3" :pago [10]}
+ {:machine "M4" :tipo :venta :codigo "C3" :pago [10]}]
